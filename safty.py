@@ -22,6 +22,8 @@ FULL_YEAR = {
         "11": "Novembro",
         "12": "Dezembro",
     }
+SAFT_FILE_NAME = "saft.xml"
+HTML_FILE_NAME = "index.html"
 
 
 def get_month(start_date):
@@ -208,7 +210,7 @@ class Safty(object):
 
 m = Safty()
 
-m.load_file("saft_anonymized.xml")
+m.load_file(SAFT_FILE_NAME)
 m.process_invoices()
 m.calculate_total()
-m.save_to_html("index.html")
+m.save_to_html(HTML_FILE_NAME)
